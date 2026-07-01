@@ -1,0 +1,78 @@
+canonical_identifier: bkk:krp/KR6k0285/G/v1
+canonical_location: https://kanripo.org/bkk/KR6k0285/G/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 律學要略
+  identifiers:
+    krp: KR6k0285
+    cbeta: G104n2270
+    cbeta_old_id: G104n2270
+    authorityid: CA0008635
+    json_key: G2270
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/G/G104/G104n2270.xml
+    old_id: G104n2270
+  edition:
+    short: G
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0285_000-G.yaml, hash: 'sha256:57bdce941c39c210009355540e1aa994324c457b45913a76ef21b1876f531fc1'}
+  - {seq: 1, filename: KR6k0285_001-G.yaml, hash: 'sha256:abc1824889aa73e3de6a745b8a9a2967fb5c417a27e5e7111cbba679b43c67ab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0285_000-G.markers.yaml, hash: 'sha256:fbe6d2a3c2924a9489b367c81d529c2cf6aa68a565d138e5a7be5c3926a4a61d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0285_001-G.markers.yaml, hash: 'sha256:d0e5e3ffa99e223e6bc55c252d2678709b70e4a53022169f86a3ce7fc50b1b01'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0285_G_001-juan-start
+    span:
+    - body
+    - 0
+    - 7246
+  label: 律學要略　附菩薩戒受隨綱要表　乙亥十一月講
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0285_G_001-mulu-1
+    span:
+    - body
+    - 19
+    - 19
+  label: 概說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0285_G_001-mulu-2
+    span:
+    - body
+    - 1427
+    - 1427
+  label: 三歸五戒乃至菩薩戒之要略
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0285_G_001-mulu-3
+    span:
+    - body
+    - 5596
+    - 5596
+  label: 結語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0285_G_001-mulu-4
+    span:
+    - body
+    - 6112
+    - 6112
+  label: 菩薩戒受隨綱要表
+  type: mulu
+  level: 1
+hash: sha256:c3677334bd43154f9f54d9613537e075a5e8ba3e1ac08430ea284345315e1039
