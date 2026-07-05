@@ -14,9 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6k0285_000.yaml, hash: 'sha256:57bdce941c39c210009355540e1aa994324c457b45913a76ef21b1876f531fc1'}
-  - {seq: 1, filename: KR6k0285_001.yaml, hash: 'sha256:8b014a04d4ac2ec0534c6b1f2c0b0573005bd9d2a6ba8e9ba455de629a054d2f'}
+  - {seq: 1, filename: KR6k0285_001.yaml, hash: 'sha256:abc1824889aa73e3de6a745b8a9a2967fb5c417a27e5e7111cbba679b43c67ab'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0285_001.markers.yaml, hash: 'sha256:741219be7a5edc958f0b62f6c0c6269ba22e2e8472ad930b3149e7a05e679c27'}
+  - {seq: 0, role: markers, filename: assets/KR6k0285_000.markers.yaml, hash: 'sha256:2d0b8b5e9378a4cbb62f7a303f6867eefead40f6eba7f5912d7d970e05826005'}
+  - {seq: 1, role: markers, filename: assets/KR6k0285_001.markers.yaml, hash: 'sha256:ed7efb6b524ee3b975bc98965936d88229e1872f7345994f440a5c19aa2ba27c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -68,9 +69,6 @@ table_of_contents:
   label: 菩薩戒受隨綱要表
   type: mulu
   level: 1
-hash: sha256:45075cad514b5df74fc247c00ba28f82de733377372d5481ee2cab0c663070d5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:bfb0d7f1d098588a474b998e23ec468cd93f720bb51027cce862f74789e2fa6a
 editions:
 - short: G
