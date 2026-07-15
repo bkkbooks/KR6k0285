@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6k0285/v1
 canonical_location: https://kanripo.org/bkk/KR6k0285/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 律學要略
   source:
@@ -14,10 +14,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6k0285_000.yaml, hash: 'sha256:57bdce941c39c210009355540e1aa994324c457b45913a76ef21b1876f531fc1'}
-  - {seq: 1, filename: KR6k0285_001.yaml, hash: 'sha256:abc1824889aa73e3de6a745b8a9a2967fb5c417a27e5e7111cbba679b43c67ab'}
+  - {seq: 1, filename: KR6k0285_001.yaml, hash: 'sha256:53807e872b141e6f62a7f388368fd7757da5e71031c5f8f3010a202185751edb'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6k0285_000.markers.yaml, hash: 'sha256:2d0b8b5e9378a4cbb62f7a303f6867eefead40f6eba7f5912d7d970e05826005'}
-  - {seq: 1, role: markers, filename: assets/KR6k0285_001.markers.yaml, hash: 'sha256:ed7efb6b524ee3b975bc98965936d88229e1872f7345994f440a5c19aa2ba27c'}
+  - {seq: 1, role: markers, filename: assets/KR6k0285_001.markers.yaml, hash: 'sha256:cf0a235ad8fc3c25444a1e1cc4366c6934ff68540335d2bafdb67520e88ca2dc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -69,6 +69,9 @@ table_of_contents:
   label: 菩薩戒受隨綱要表
   type: mulu
   level: 1
-hash: sha256:bfb0d7f1d098588a474b998e23ec468cd93f720bb51027cce862f74789e2fa6a
+hash: sha256:a7a061c25bd3a112309b9b7c55472c8f1a24f723a9476dfa4784a7de85bd6d98
 editions:
 - short: G
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
